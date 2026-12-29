@@ -46,3 +46,17 @@ Areas of Freelance Interest
 Let's Connect
 
 I'm interested in collaborating on practical projects and helping businesses solve problems through technology.
+
+---
+
+## 📊 GitHub Statistics
+
+![Victor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=victormurangiri03-eng&show_icons=true&theme=tokyonight&hide_border=true)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=victormurangiri03-eng&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=victormurangiri03-eng&theme=tokyonight&hide_border=true)
